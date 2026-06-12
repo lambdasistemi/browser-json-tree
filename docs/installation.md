@@ -33,7 +33,7 @@ workspace:
   extraPackages:
     browser-json-tree:
       git: https://github.com/lambdasistemi/browser-json-tree.git
-      ref: v0.1.0           # or the latest tag from /releases
+      ref: v0.2.0           # or the latest tag from /releases
       dependencies:
         - argonaut-core
         - halogen
@@ -62,7 +62,7 @@ Two equivalent options.
     ```json
     {
       "dependencies": {
-        "browser-json-tree": "github:lambdasistemi/browser-json-tree#v0.1.0"
+        "browser-json-tree": "github:lambdasistemi/browser-json-tree#v0.2.0"
       }
     }
     ```
